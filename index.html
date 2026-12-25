@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mert.Builds · linkler</title>
+<meta name="description" content="Videolarda geçen siteler ve araçlar.">
+<meta name="theme-color" content="#000000">
+<style>
+*{box-sizing:border-box;margin:0}
+:root{--mor:#b46bff;--kir:#ff3b30;--kart:#141414;--soluk:#a8a8b0}
+body{background:#000;color:#fff;font:400 16px/1.45 system-ui,"Segoe UI",Roboto,sans-serif;padding:36px 20px 56px}
+main{max-width:460px;margin:auto}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:3px solid var(--mor);outline-offset:4px}
+h1{font-size:34px;font-weight:900;letter-spacing:-.03em;line-height:1}
+h1 span{color:var(--mor)}
+header p{color:var(--soluk);margin-top:8px}
+.son{display:grid;grid-template-columns:1fr 104px;gap:16px;align-items:center;margin-top:28px;padding:24px 20px;background:#160e22;border:2px solid var(--mor);border-radius:22px}
+.son h2{font-size:27px;font-weight:900;letter-spacing:-.02em;line-height:1.1;text-wrap:balance}
+.son p{color:#d5cfe0;margin-top:8px;font-size:15px}
+.git{grid-column:1/-1;background:var(--mor);color:#000;font-weight:800;font-size:18px;text-align:center;padding:14px;border-radius:14px}
+.son:active,.sira:active{opacity:.75}
+.apk{position:relative}
+.apk svg{display:block;width:100%}
+.apk i{position:absolute;left:-6px;right:-6px;top:4%;height:3px;background:var(--kir);box-shadow:0 0 14px var(--kir);animation:tara 2.4s ease-in-out infinite alternate}
+@keyframes tara{to{top:94%}}
+@media(prefers-reduced-motion:reduce){.apk i{animation:none;top:50%}}
+.not{color:var(--soluk);font-size:14px;margin-top:10px}
+h3{font-size:19px;font-weight:800;margin:36px 0 4px}
+.sira{display:flex;align-items:center;gap:14px;padding:16px 0;border-bottom:1px solid #26262b;min-height:68px}
+.sira b{display:block;font-weight:700;font-size:17px;line-height:1.25}
+.sira small{color:var(--soluk);font-size:14px}
+.sira>div{flex:1}
+.kelime{flex:none;min-width:82px;text-align:center;font-weight:900;font-size:14px;color:var(--mor);border:2px solid var(--mor);border-radius:10px;padding:7px 8px}
+.ok{flex:none;color:var(--mor);font-weight:800}
+footer{margin-top:36px;color:var(--soluk);font-size:14px}
+footer a{color:var(--mor);font-weight:700;display:inline-block;padding:10px 0}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>Mert<span>.</span>Builds</h1>
+  <p>Videolarda geçen siteler burada.</p>
+</header>
+
+<a class="son" href="https://wasmdroid.dev">
+  <div>
+    <h2>APK'yı telefonuna kurmadan dene</h2>
+    <p>Tarayıcıda çalışan Android.</p>
+  </div>
+  <div class="apk" aria-hidden="true">
+    <svg viewBox="0 0 104 132" fill="none"><path d="M4 4h64l32 32v92H4z" fill="#0c0713" stroke="#b46bff" stroke-width="4" stroke-linejoin="round"/><path d="M68 4l32 32H68z" fill="#b46bff"/><path d="M28 74a24 24 0 0148 0z" fill="#fff"/><path d="M36 48l6 9M68 48l-6 9" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="43" cy="65" r="2.6" fill="#0c0713"/><circle cx="61" cy="65" r="2.6" fill="#0c0713"/><text x="52" y="106" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="900" font-size="22" fill="#fff">.APK</text></svg>
+    <i></i>
+  </div>
+  <span class="git">wasmdroid.dev'i aç</span>
+</a>
+<p class="not">Virüs taraması değildir. İçine şifre ve kart bilgisi girme.</p>
+
+<section id="gemini">
+  <h3>Süresi doluyor</h3>
+  <a class="sira" href="https://gemini.google/tr/students">
+    <div><b>Üniversiteliye 12 ay ücretsiz Gemini</b><small>Son gün 31 Aralık. Şartlar Google'ın sayfasında.</small></div><span class="ok" aria-hidden="true">Aç</span>
+  </a>
+</section>
+
+<h3>Yoruma yaz, DM'den gelsin</h3>
+<p class="not" style="margin-top:0">Gönderiyi aç, kelimeyi yorum olarak yaz.</p>
+<a class="sira" href="https://www.instagram.com/p/DhUpQunCMNn/"><span class="kelime">LİSTE</span><div><b>Öğrenciye ücretsiz 6 program</b><small>AutoCAD, GitHub, Figma ve diğerleri</small></div></a>
+<a class="sira" href="https://www.instagram.com/reel/DhV8-1LIOqm/"><span class="kelime">YEDEK</span><div><b>Açılmayan bilgisayardan dosya kurtarma</b><small>Kullandığım ücretsiz programlar</small></div></a>
+<a class="sira" href="https://www.instagram.com/reel/DgUQT3Lh571/"><span class="kelime">JARVIS</span><div><b>AutoCAD'de sayım yapan asistan</b><small>Ücretsiz ve açık kaynak</small></div></a>
+<a class="sira" href="https://www.instagram.com/reel/DgaAUEihfdb/"><span class="kelime">EKİP</span><div><b>5 yapay zekâ çalışanımın kural dosyaları</b><small>Kopyala, kendi yapay zekâna yapıştır</small></div></a>
+
+<footer><a href="https://www.instagram.com/mertbuilds_/">Instagram'da @mertbuilds_</a></footer>
+</main>
+<script>if(new Date()>new Date('2027-01-01T00:00:00+03:00'))document.getElementById('gemini').remove()</script>
+</body>
+</html>
